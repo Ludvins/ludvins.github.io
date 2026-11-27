@@ -31,7 +31,8 @@ resume:
 - `publications.yml` contains publication metadata, abstracts, tags, and links.
 - `experience.yml` contains professional and academic positions.
 - `engineering.yml` contains professional engineering projects shown on the
-  Code page and in the resume.
+  Code page and in the resume. An optional `resume_description` keeps a PDF
+  entry shorter than its website description.
 - `education.yml` contains degrees, training, and academic honors.
 - `code.yml` contains open-source entries shown on the Code page and in the
   resume.

@@ -1,3 +1,15 @@
+- title: "EUPolicyEO"
+  description: >-
+    Evidence explorer for the EU Nature Restoration Regulation. Extracts
+    source-linked monitoring requirements and retrieves candidate Copernicus/NASA
+    Earth-observation products and CORDIS projects using BM25 and MiniLM semantic
+    search. Built with Python, FastAPI, MLflow, and a TypeScript browser app.
+  resume_description: >-
+    EU policy-to-Earth-observation explorer linking cited monitoring requirements
+    to candidate EO products and research projects through BM25/MiniLM search;
+    built with Python, FastAPI, MLflow, and TypeScript.
+  url: "https://github.com/Ludvins/EUPolicyEO"
+
 - title: "Research Tab"
   description: >-
     Connected research workspace for planning projects, tracking experiments

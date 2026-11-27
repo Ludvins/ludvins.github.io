@@ -384,7 +384,7 @@ def grouped_section(
     first = KeepTogether([section_heading(title, styles, width), Spacer(1, 4), entries[0]])
     flowables: list[Any] = [Spacer(1, 7), first]
     for entry in entries[1:]:
-        flowables.extend([Spacer(1, 3.2), entry])
+        flowables.extend([Spacer(1, 1.8), entry])
     return flowables
 
 
@@ -488,8 +488,9 @@ def build_story(
         url = plain(project.get("url"))
         left = link_markup(title, url) if url else f"<b>{title}</b>"
         details = []
-        if project.get("description"):
-            details.append(markup(project["description"]))
+        description = project.get("resume_description") or project.get("description")
+        if description:
+            details.append(markup(description))
         if project.get("technologies"):
             details.append(
                 f'<b>Technologies:</b> {markup(", ".join(project["technologies"]))}'
