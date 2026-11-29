@@ -871,6 +871,13 @@ summary {
   font-weight: 600;
 }
 
+.selected-card .project-tech {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
 .selected-abstract-toggle {
   position: absolute;
   width: 1px;

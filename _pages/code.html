@@ -26,6 +26,9 @@ description: Engineering projects and open-source contributions by Luis A. Orteg
               <h3>{{ project.title | escape }}</h3>
             </div>
             <span>{{ project.description }}</span>
+            {% if project.technologies %}
+              <span class="project-tech"><b>Tech:</b> {{ project.technologies | join: ", " }}</span>
+            {% endif %}
           </div>
           {% if project.url %}
             <div class="inline-actions">

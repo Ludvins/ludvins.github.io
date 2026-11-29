@@ -133,43 +133,40 @@ description: Probabilistic Machine Learning research by Luis A. Ortega.
   </section>
 
   <section class="section-block selected-work">
-    <p class="section-kicker">Selected Work</p>
+    <p class="section-kicker">Selected Publications</p>
     <div class="selected-list">
-      {% assign selected_publication_ids = 'diversity-generalization-ensembles,variational-linearized-laplace,pac-bayes-chernoff' | split: ',' %}
-      {% for selected_id in selected_publication_ids %}
-        {% for publication in site.data.publications %}
-          {% if publication.id == selected_id %}
-            <input
-              class="selected-abstract-toggle"
-              type="checkbox"
-              id="selected-abstract-toggle-{{ publication.id }}"
-              aria-controls="selected-abstract-{{ publication.id }}"
-            />
-            <article class="selected-card accent-{{ publication.accent | default: 'oxblood' }}">
-              <div>
-                <p>{{ publication.venue }}</p>
-                <h3>{{ publication.title }}</h3>
-                <label class="selected-abstract-control" for="selected-abstract-toggle-{{ publication.id }}">
-                  <span class="selected-abstract-label-show">Show Abstract</span>
-                  <span class="selected-abstract-label-hide">Hide Abstract</span>
-                </label>
-                <p id="selected-abstract-{{ publication.id }}" class="selected-abstract">{{ publication.abstract }}</p>
-              </div>
-              <div class="inline-actions">
-                {% for link in publication.links %}
-                  {% if link.label == 'PDF' %}
-                    <a href="{{ link.url }}">Paper</a>
-                  {% endif %}
-                {% endfor %}
-                {% for link in publication.links %}
-                  {% if link.label == 'Code' %}
-                    <a href="{{ link.url }}">{{ link.label }}</a>
-                  {% endif %}
-                {% endfor %}
-              </div>
-            </article>
-          {% endif %}
-        {% endfor %}
+      {% for publication in site.data.publications %}
+        {% if publication.ongoing != true and publication.include_in_resume != false %}
+          <input
+            class="selected-abstract-toggle"
+            type="checkbox"
+            id="selected-abstract-toggle-{{ publication.id }}"
+            aria-controls="selected-abstract-{{ publication.id }}"
+          />
+          <article class="selected-card accent-{{ publication.accent | default: 'oxblood' }}">
+            <div>
+              <p>{{ publication.venue }}</p>
+              <h3>{{ publication.title }}</h3>
+              <label class="selected-abstract-control" for="selected-abstract-toggle-{{ publication.id }}">
+                <span class="selected-abstract-label-show">Show Abstract</span>
+                <span class="selected-abstract-label-hide">Hide Abstract</span>
+              </label>
+              <p id="selected-abstract-{{ publication.id }}" class="selected-abstract">{{ publication.abstract }}</p>
+            </div>
+            <div class="inline-actions">
+              {% for link in publication.links %}
+                {% if link.label == 'PDF' %}
+                  <a href="{{ link.url }}">Paper</a>
+                {% endif %}
+              {% endfor %}
+              {% for link in publication.links %}
+                {% if link.label == 'Code' %}
+                  <a href="{{ link.url }}">{{ link.label }}</a>
+                {% endif %}
+              {% endfor %}
+            </div>
+          </article>
+        {% endif %}
       {% endfor %}
     </div>
   </section>

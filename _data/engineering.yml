@@ -1,13 +1,23 @@
 - title: "EUPolicyEO"
   description: >-
-    Evidence explorer for the EU Nature Restoration Regulation. Extracts
-    source-linked monitoring requirements and retrieves candidate Copernicus/NASA
-    Earth-observation products and CORDIS projects using BM25 and MiniLM semantic
-    search. Built with Python, FastAPI, MLflow, and a TypeScript browser app.
+    Built a Python pipeline that extracts Article 20 monitoring requirements from
+    the EU Nature Restoration Regulation, harmonises Copernicus STAC and NASA CMR
+    catalogue metadata, and links relevant CORDIS research. Implemented BM25 and
+    MiniLM hybrid search, criteria-based EO suitability screening, and item-level
+    coverage checks. A local Qwen RAG workflow generates evidence briefs with
+    source citations.
   resume_description: >-
-    EU policy-to-Earth-observation explorer linking cited monitoring requirements
-    to candidate EO products and research projects through BM25/MiniLM search;
-    built with Python, FastAPI, MLflow, and TypeScript.
+    Built Article 20 EO pipeline: Copernicus/NASA/CORDIS, BM25/MiniLM search,
+    suitability/item checks and cited Qwen RAG briefs.
+  technologies:
+    - Python
+    - FastAPI
+    - ONNX Runtime
+    - Qwen/Ollama
+    - MLflow
+    - Docker Compose
+    - QGIS
+    - TypeScript
   url: "https://github.com/Ludvins/EUPolicyEO"
 
 - title: "Research Tab"
