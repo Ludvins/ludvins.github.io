@@ -7,7 +7,7 @@ degrees:
 
   - date: "11/2021-11/2025"
     label: "Doctoral training"
-    title: "Ph.D. Student"
+    title: "Ph.D. in Computer Science"
     institution: "Autonomous University of Madrid"
     detail: "Thesis: <em>Uncertainty Estimation and Generalization Bounds for Modern Deep Learning</em>"
     links:
